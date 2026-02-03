@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Immediate Contact Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                        "danger": "#ef4444",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-safety-gradient {
+            background: radial-gradient(circle at top right, rgba(239, 68, 68, 0.1) 0%, transparent 70%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<div class="flex items-center bg-white dark:bg-zinc-900 p-4 pb-2 justify-between border-b border-gray-100 dark:border-zinc-800">
+<div aria-label="返回" class="text-[#131811] dark:text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined text-3xl">arrow_back_ios</span>
+</div>
+<h2 class="text-[#131811] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">确认呼叫</h2>
+</div>
+<!-- Main Content Area with Safety Accents -->
+<div class="flex-1 flex flex-col items-center justify-center px-6 py-10 bg-safety-gradient">
+<!-- Urgency Icon Wrapper -->
+<div class="mb-8 p-6 bg-red-50 dark:bg-red-900/20 rounded-full animate-pulse">
+<span class="material-symbols-outlined text-danger text-7xl" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+<!-- Headline Text -->
+<div class="w-full max-w-[480px]">
+<h1 class="text-[#131811] dark:text-white tracking-tight text-[36px] md:text-[40px] font-bold leading-tight text-center pb-6">
+                您需要<br/><span class="text-danger">【立刻联系社区】</span>吗？
+            </h1>
+</div>
+<!-- Body Text -->
+<div class="w-full max-w-[480px]">
+<p class="text-[#131811] dark:text-gray-300 text-xl font-medium leading-relaxed pb-8 px-4 text-center">
+                点击下方绿色按钮，将为您立即接通社区 24 小时服务中心。
+            </p>
+</div>
+<!-- Action Button Group -->
+<div class="w-full max-w-[480px] space-y-6">
+<button class="flex min-w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-24 px-8 bg-primary text-[#131811] text-2xl font-bold leading-normal tracking-wide shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined mr-3 text-4xl" style="font-variation-settings: 'FILL' 1;">call</span>
+<span class="truncate">📞 确认呼叫</span>
+</button>
+<button class="flex min-w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-20 px-8 bg-gray-200 dark:bg-zinc-800 text-[#131811] dark:text-white text-xl font-bold leading-normal tracking-wide active:scale-95 transition-transform">
+<span class="material-symbols-outlined mr-3 text-3xl">undo</span>
+<span class="truncate">🔙 按错了，返回</span>
+</button>
+</div>
+</div>
+<!-- Safety Information Footer -->
+<div class="px-6 py-4 text-center">
+<p class="text-gray-500 dark:text-gray-400 text-sm">
+            如果您正处于生命危险，请直接拨打 <span class="text-danger font-bold">120</span>
+</p>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="sticky bottom-0 w-full bg-white dark:bg-zinc-900 border-t border-gray-100 dark:border-zinc-800">
+<div class="flex gap-2 px-4 pb-6 pt-3 max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<p class="text-[10px] font-bold">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined text-2xl">ecg_heart</span>
+<p class="text-[10px] font-bold">健康</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+<p class="text-[10px] font-bold">社区</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<p class="text-[10px] font-bold">我的</p>
+</a>
+</div>
+</div>
+</body></html>

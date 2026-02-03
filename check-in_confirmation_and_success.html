@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Background/Status Screen Content (Step 1 visible behind modal) -->
+<div class="flex flex-col w-full opacity-50 pointer-events-none">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-zinc-900 p-4 pb-2 justify-between">
+<div class="text-[#131811] dark:text-white flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-[#131811] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">每日打卡</h2>
+</div>
+<!-- Main Content Placeholder -->
+<div class="px-4 py-8 flex flex-col items-center gap-6">
+<div class="w-32 h-32 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-6xl">favorite</span>
+</div>
+<div class="w-full space-y-4">
+<div class="h-20 bg-white dark:bg-zinc-800 rounded-xl border-2 border-primary shadow-sm"></div>
+<div class="h-20 bg-white dark:bg-zinc-800 rounded-xl border border-zinc-200"></div>
+</div>
+</div>
+</div>
+<!-- Step 2: Confirmation Modal Overlay -->
+<div class="fixed inset-0 z-50 flex flex-col justify-end bg-black/60 backdrop-blur-sm">
+<!-- Bottom Sheet Container -->
+<div class="flex flex-col items-stretch bg-white dark:bg-zinc-900 rounded-t-3xl shadow-2xl animate-slide-up">
+<!-- BottomSheetHandle -->
+<button class="flex h-8 w-full items-center justify-center">
+<div class="h-1.5 w-12 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+</button>
+<!-- SectionHeader -->
+<div class="px-4 pt-2">
+<h4 class="text-[#6b8961] dark:text-primary text-base font-bold leading-normal tracking-[0.05em] text-center uppercase">确认状态</h4>
+</div>
+<!-- HeadlineText -->
+<div class="px-6 pt-6 pb-4">
+<h3 class="text-[#131811] dark:text-white tracking-tight text-2xl font-bold leading-snug text-center">
+                        您选择的是：<br/>
+<span class="text-primary">【今天一切正常】</span><br/>
+                        确认提交吗？
+                    </h3>
+</div>
+<!-- ButtonGroup -->
+<div class="flex justify-center pb-10">
+<div class="flex flex-1 gap-4 max-w-[480px] flex-col items-stretch px-6 py-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-5 bg-primary text-[#131811] text-xl font-bold leading-normal tracking-[0.015em] w-full shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="truncate">✅ 确认提交</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-5 bg-zinc-100 dark:bg-zinc-800 text-[#131811] dark:text-white text-lg font-bold leading-normal tracking-[0.015em] w-full active:scale-95 transition-transform">
+<span class="truncate">🔙 返回重选</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Success Message Hidden layer (Step 3) - For demonstration purpose in one flow -->
+<!-- In a real app this replaces the content above after clicking confirm -->
+<div class="hidden fixed inset-0 z-[60] flex flex-col bg-background-light dark:bg-background-dark items-center justify-center p-6 text-center">
+<div class="mb-8 relative">
+<div class="w-32 h-32 bg-primary/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-7xl text-primary">check_circle</span>
+</div>
+<div class="absolute -top-2 -right-2 text-3xl">🌸</div>
+</div>
+<h2 class="text-3xl font-bold text-[#131811] dark:text-white mb-4 leading-tight">打卡完成啦</h2>
+<p class="text-lg text-zinc-600 dark:text-zinc-400 mb-12">社区已经收到您的信息，祝您度过愉快的一天！</p>
+<button class="flex min-w-[240px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-primary text-[#131811] text-lg font-bold shadow-xl shadow-primary/30">
+<span class="truncate">返回首页</span>
+</button>
+</div>
+</div>
+<!-- Visual Divider for iOS home indicator -->
+<div class="fixed bottom-1 left-1/2 -translate-x-1/2 w-32 h-1 bg-zinc-300 dark:bg-zinc-700 rounded-full pointer-events-none"></div>
+</body></html>

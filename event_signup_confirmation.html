@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec37",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102213",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-full min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden max-w-[430px] mx-auto shadow-2xl border-x border-zinc-100 dark:border-zinc-800">
+<div class="flex items-center bg-white dark:bg-zinc-900 p-4 pb-2 justify-between border-b border-zinc-100 dark:border-zinc-800">
+<div class="text-[#111812] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined !text-3xl">arrow_back_ios</span>
+</div>
+<h2 class="text-[#111812] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">报名确认</h2>
+</div>
+<div class="px-6 pt-10 pb-6 text-center">
+<h1 class="text-[#111812] dark:text-white tracking-tight text-[36px] font-bold leading-tight">确定要参加这个活动吗？</h1>
+<p class="text-[#618968] dark:text-zinc-400 text-xl mt-4 font-medium">请核对活动信息，确认无误后点击参加</p>
+</div>
+<div class="flex-1 px-4 overflow-y-auto">
+<div class="p-2 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-zinc-900 overflow-hidden border border-zinc-100 dark:border-zinc-800">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Group of elderly people practicing calligraphy in a bright community center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_t1pf7piYmh8VhzWV8TgkUYWatVUIY5rGUyVONrjetFiwHdn-3rh6t6gTmfN0CzzZTVsvzqRcEBmd0AXBsDB0_aHW5wUj-YZpGfIGbvNkGmcJsAfkERtTyLagA0hk7SG_A3v4G6iA0C3K7cWME5wA4Jd2CDg-xA5GLWkVYkhzjfeZ4E5QhJC6FAWCP9Bu8-k5WxAYjImpEkNXMN77rNSq8Az0cA56XFXNnkQcu7s6w4XmvAWEJUE1_jHMjpO_eBe3b9mZYJnRWtY");'>
+</div>
+<div class="flex w-full flex-col items-stretch justify-center gap-4 p-6">
+<div class="flex items-start justify-between gap-2">
+<p class="text-[#111812] dark:text-white text-3xl font-bold leading-tight tracking-tight">社区长者书法交流会</p>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="bg-primary/10 p-2 rounded-full shrink-0">
+<span class="material-symbols-outlined !text-3xl text-green-700 dark:text-primary">calendar_today</span>
+</div>
+<p class="text-[#111812] dark:text-zinc-200 text-xl font-bold leading-normal">2023年10月25日 14:00</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-primary/10 p-2 rounded-full shrink-0">
+<span class="material-symbols-outlined !text-3xl text-green-700 dark:text-primary">location_on</span>
+</div>
+<p class="text-[#111812] dark:text-zinc-200 text-xl font-bold leading-normal">社区活动中心二楼 201室</p>
+</div>
+</div>
+<div class="mt-4 p-5 rounded-xl bg-background-light dark:bg-zinc-800 flex items-center justify-between border-2 border-dashed border-primary/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary !text-4xl">volume_up</span>
+<p class="text-[#111812] dark:text-zinc-200 text-lg font-bold leading-tight">播报详情</p>
+</div>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-[#111812] text-lg font-bold shadow-md active:scale-95 transition-transform">
+<span class="truncate">立即播放</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center mt-auto pb-4">
+<div class="flex flex-1 gap-4 max-w-[480px] flex-col items-stretch px-6 py-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-20 px-5 bg-primary text-[#111812] text-2xl font-bold leading-normal tracking-[0.015em] w-full shadow-xl active:ring-4 ring-primary/40 ring-offset-2 transition-all">
+<span class="truncate">✅ 确认参加</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-18 px-5 bg-zinc-200 dark:bg-zinc-800 text-[#111812] dark:text-white text-xl font-bold leading-normal tracking-[0.015em] w-full shadow-md active:bg-zinc-300 dark:active:bg-zinc-700 transition-all">
+<span class="truncate">🔙 我再看看</span>
+</button>
+</div>
+</div>
+<div class="flex gap-1 border-t border-zinc-100 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-2 pb-8 pt-4">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#618968] dark:text-zinc-500 py-1" href="#">
+<span class="material-symbols-outlined !text-3xl">home</span>
+<p class="text-sm font-bold leading-none tracking-tight">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#111812] dark:text-white py-1" href="#">
+<span class="material-symbols-outlined !text-3xl" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<p class="text-sm font-extrabold leading-none tracking-tight">社区活动</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#618968] dark:text-zinc-500 py-1" href="#">
+<span class="material-symbols-outlined !text-3xl">newspaper</span>
+<p class="text-sm font-bold leading-none tracking-tight">社区动态</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#618968] dark:text-zinc-500 py-1" href="#">
+<span class="material-symbols-outlined !text-3xl">person</span>
+<p class="text-sm font-bold leading-none tracking-tight">我的</p>
+</a>
+</div>
+</div>
+
+</body></html>

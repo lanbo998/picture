@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Daily Health Status Selection</title>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+        .material-symbols-outlined {
+            font-size: 32px !important;}
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#131811] dark:text-white antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-x-hidden">
+<div class="flex items-center bg-white dark:bg-[#1a2e14] p-4 pb-2 justify-between shrink-0">
+<div class="text-[#131811] dark:text-white flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-[#131811] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center">健康状态打卡</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-12 cursor-pointer items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-[#131811] dark:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px !important;">volume_up</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col flex-1 overflow-y-auto">
+<div class="flex flex-col gap-3 p-6">
+<div class="flex gap-6 justify-between items-end">
+<p class="text-[#131811] dark:text-white/80 text-lg font-medium leading-normal">打卡进度</p>
+<p class="text-[#131811] dark:text-white text-xl font-bold leading-normal">2/4</p>
+</div>
+<div class="h-4 rounded-full bg-[#dee6db] dark:bg-white/10 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 50%;"></div>
+</div>
+</div>
+<div class="px-6 py-8">
+<h1 class="text-[#131811] dark:text-white tracking-tight text-4xl font-bold leading-tight text-center">
+                    今天感觉怎么样？
+                </h1>
+<p class="text-center text-[#6b8961] dark:text-primary/70 mt-2 text-lg">请选择最符合您现状的选项</p>
+</div>
+<div class="flex flex-1 justify-center px-6 pb-12">
+<div class="flex flex-1 gap-6 max-w-[480px] flex-col items-stretch">
+<button class="flex min-h-[100px] cursor-pointer items-center justify-start overflow-hidden rounded-xl px-8 bg-primary text-[#131811] text-2xl font-bold leading-normal tracking-[0.015em] w-full shadow-lg border-2 border-primary active:scale-95 transition-transform">
+<span class="mr-4 text-4xl">😊</span>
+<span class="truncate">今天一切正常</span>
+</button>
+<button class="flex min-h-[100px] cursor-pointer items-center justify-start overflow-hidden rounded-xl px-8 bg-[#FFB347] text-[#131811] text-2xl font-bold leading-normal tracking-[0.015em] w-full shadow-lg border-2 border-[#FFB347] active:scale-95 transition-transform">
+<span class="mr-4 text-4xl">😐</span>
+<span class="truncate">有点不舒服</span>
+</button>
+<button class="flex min-h-[100px] cursor-pointer items-center justify-start overflow-hidden rounded-xl px-8 bg-[#FF4B4B] text-white text-2xl font-bold leading-normal tracking-[0.015em] w-full shadow-lg border-2 border-[#FF4B4B] active:scale-95 transition-transform">
+<span class="mr-4 text-4xl">❗</span>
+<span class="truncate">需要联系社区</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex gap-1 border-t border-[#f1f4f0] dark:border-white/10 bg-white dark:bg-[#1a2e14] px-2 pb-8 pt-3 shrink-0">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#6b8961] dark:text-white/60" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[13px] font-bold leading-normal tracking-[0.01em]">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#6b8961] dark:text-white/60" href="#">
+<span class="material-symbols-outlined">event_note</span>
+<p class="text-[13px] font-bold leading-normal tracking-[0.01em]">社区活动</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#6b8961] dark:text-white/60" href="#">
+<span class="material-symbols-outlined">forum</span>
+<p class="text-[13px] font-bold leading-normal tracking-[0.01em]">社区动态</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#6b8961] dark:text-white/60" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[13px] font-bold leading-normal tracking-[0.01em]">我的</p>
+</a>
+</div>
+</div>
+
+</body></html>

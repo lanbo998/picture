@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-white dark:bg-zinc-900 p-4 pb-2 justify-between border-b border-zinc-100 dark:border-zinc-800">
+<div class="text-zinc-900 dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios</span>
+</div>
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">反馈成功</h2>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-10">
+<!-- Illustration/Icon -->
+<div class="mb-8 flex justify-center items-center w-32 h-32 bg-primary/20 rounded-full">
+<span class="material-symbols-outlined text-primary text-6xl">check_circle</span>
+</div>
+<!-- Success Message -->
+<div class="text-center w-full max-w-md">
+<h1 class="text-zinc-900 dark:text-white tracking-light text-[32px] font-bold leading-tight pb-4">
+                已收到您的反馈 🧡
+            </h1>
+<p class="text-zinc-600 dark:text-zinc-400 text-lg font-normal leading-relaxed px-4">
+                社区工作人员很快会联系您，<br/>请留意电话。
+            </p>
+</div>
+<!-- Decorative Card for Reassurance -->
+<div class="mt-10 w-full max-w-sm p-6 bg-white dark:bg-zinc-900 rounded-lg shadow-sm border border-zinc-100 dark:border-zinc-800 flex items-start gap-4">
+<div class="bg-primary/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+</div>
+<div>
+<h4 class="text-zinc-900 dark:text-white font-bold text-base mb-1">健康服务保障</h4>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm leading-snug">我们的团队 24 小时为您提供关怀服务。</p>
+</div>
+</div>
+</main>
+<!-- Bottom Actions -->
+<footer class="p-6 bg-white dark:bg-zinc-900 border-t border-zinc-100 dark:border-zinc-800">
+<div class="flex flex-col gap-4 max-w-md mx-auto">
+<!-- Primary Action: Back to Home -->
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-6 bg-primary text-zinc-900 text-xl font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/20 hover:opacity-90 active:scale-95 transition-transform">
+<span class="truncate">返回首页</span>
+</button>
+<!-- Secondary Action: Call Directly -->
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-4 bg-transparent text-zinc-600 dark:text-zinc-300 gap-2 text-base font-bold leading-normal tracking-[0.015em] border border-zinc-200 dark:border-zinc-700">
+<span class="material-symbols-outlined text-xl">call</span>
+<span class="truncate">直接打电话</span>
+</button>
+</div>
+<!-- Safe area spacing for iOS -->
+<div class="h-6"></div>
+</footer>
+</body></html>

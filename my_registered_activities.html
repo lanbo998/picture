@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>我的报名 - My Registered Activities</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+            font-size: 32px;}
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col max-w-md mx-auto shadow-2xl bg-white dark:bg-background-dark overflow-x-hidden">
+<div class="sticky top-0 z-10 flex items-center bg-white dark:bg-background-dark p-4 border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-center w-12 h-12 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<span class="material-symbols-outlined text-[#111813] dark:text-white">arrow_back</span>
+</div>
+<h2 class="text-[#111813] dark:text-white text-2xl font-bold leading-tight tracking-tight flex-1 ml-2">我的报名</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-12 w-12 bg-transparent text-[#111813] dark:text-white">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<div class="flex-1 px-4 py-6 space-y-6 pb-32">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 overflow-hidden">
+<div class="w-full h-48 bg-center bg-no-repeat bg-cover" data-alt="Elderly people practicing traditional Chinese calligraphy together" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnSMEafIuNIV0r33eLXKwQQCOK8dCoMyOkeNIoHGy4zyor1zovmAdAH5eFDEOPwmvWcK2UB7Emis-XwRx6g3My3fPpz75m0TW_3_5tG420fhPpL30qJgv2VdI4PM8dDv1obXPHqCmFQobaIPkV6RVqrCPue6jPpUVEHNiIBNn_3KrD7xnzXJ0cPY55r3H9Cmj3699_sKcjl1oQokHh4792ZNHScTlW6ku5gWfgasuQTa2Pxk8PzW5KOIxVOGT4ro_K4cIH6dpH8w8");'>
+</div>
+<div class="flex w-full flex-col p-5 gap-3">
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 bg-primary/20 text-[#0a7a2e] dark:text-primary text-base font-bold rounded-full">报名成功</span>
+</div>
+<p class="text-[#111813] dark:text-white text-2xl font-bold leading-tight">书法课</p>
+<div class="space-y-1">
+<div class="flex items-center gap-2 text-[#61896f] dark:text-gray-400">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<p class="text-lg font-medium">时间：2023-11-20 09:00</p>
+</div>
+<div class="flex items-center gap-2 text-[#61896f] dark:text-gray-400">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-lg font-medium">地点：社区文化中心</p>
+</div>
+</div>
+<button class="mt-2 w-full flex cursor-pointer items-center justify-center rounded-xl h-14 bg-primary text-[#111813] text-xl font-bold transition-transform active:scale-95" data-location="Beijing">
+<span class="material-symbols-outlined mr-2">map</span>
+<span>查看地图</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 overflow-hidden">
+<div class="w-full h-48 bg-center bg-no-repeat bg-cover" data-alt="Group of elderly people performing Tai Chi in a park" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOBH_859bSXvw1KeV04lDWA0HTCFTDIVG8uH8-T79rV3_Gb0WAkZCtw7Kxd2OGvZ2b9JHbQtHR0mmsmLyT7MvtgGIJKWMoQihGA3GjpHvSmymFmRZtqVDKNhn0SSmM0TWhBYkBplmEUi4G02vhVvpGjpTqVZA6qdRyvKW2Rz4lokXzTwpBasvkSYW_MgWBH0KeUIN-DMPSWQz-Wf8YcykqzZlRxBFZoZKKNq0RnWyt2NGpzZqa4qMaQfyTtIzxrWIFpPrrucnRkCI");'>
+</div>
+<div class="flex w-full flex-col p-5 gap-3">
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 bg-primary/20 text-[#0a7a2e] dark:text-primary text-base font-bold rounded-full">报名成功</span>
+</div>
+<p class="text-[#111813] dark:text-white text-2xl font-bold leading-tight">太极拳</p>
+<div class="space-y-1">
+<div class="flex items-center gap-2 text-[#61896f] dark:text-gray-400">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<p class="text-lg font-medium">时间：2023-11-21 08:30</p>
+</div>
+<div class="flex items-center gap-2 text-[#61896f] dark:text-gray-400">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-lg font-medium">地点：阳光公园南门广场</p>
+</div>
+</div>
+<button class="mt-2 w-full flex cursor-pointer items-center justify-center rounded-xl h-14 bg-primary text-[#111813] text-xl font-bold transition-transform active:scale-95" data-location="Shanghai">
+<span class="material-symbols-outlined mr-2">map</span>
+<span>查看地图</span>
+</button>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto flex items-center justify-between border-t border-[#f0f4f2] bg-white dark:bg-background-dark px-2 pb-8 pt-3 z-20">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#61896f] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-sm font-bold leading-none">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#61896f] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">event</span>
+<p class="text-sm font-bold leading-none">社区活动</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#61896f] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">newspaper</span>
+<p class="text-sm font-bold leading-none">社区动态</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">person</span>
+<p class="text-sm font-bold leading-none">我的</p>
+</a>
+</div>
+</div>
+
+</body></html>

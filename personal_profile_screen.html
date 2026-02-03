@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+            min-height: 100dvh;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-[480px] mx-auto bg-white dark:bg-background-dark shadow-xl">
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-[#181111] dark:text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined text-4xl">arrow_back</span>
+</div>
+<h2 class="text-[#181111] dark:text-white text-2xl font-bold leading-tight tracking-tight flex-1 text-center pr-12">个人中心</h2>
+</div>
+<div class="flex p-6">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-40 w-40 border-4 border-primary/20 shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbkcBtjw8sv2Zj88ErUQ391iJ4P83t8zw_F4_v3-0W3no8MsRQtdBfrxbkk-BEb0HrC7O1lvFgZlrrNAINBV9Tns8Oe0B_oU3hgs4Odoa59K2OqFAJLpjIdG3PrY3a-gUDpMTySXbOalTFcydFsIWalBzRLx46Xs4rA1hglQOAIHXN85ZFIHWAE8iG623mbgJqOq9nNBRFAmlsCh_O0yoyzkvgBYnUrLDbDLyfTDFKU1aFyOeBDe0oi3zHScmae-ytkIBWG2xryVM");'>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[#181111] dark:text-white text-4xl font-bold leading-tight tracking-tight text-center">王阿姨</p>
+<div class="mt-3 px-6 py-1.5 bg-green-100 dark:bg-green-900/40 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-green-700 dark:text-green-400 text-2xl font-bold">verified</span>
+<p class="text-green-800 dark:text-green-400 text-xl font-bold">已实名认证</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center px-4 py-4">
+<div class="flex flex-1 gap-6 max-w-[480px] flex-col items-stretch">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-between overflow-hidden rounded-2xl h-24 px-8 bg-white dark:bg-[#2d1a1a] border-[3px] border-black dark:border-white text-[#181111] dark:text-white text-2xl font-bold shadow-md active:bg-gray-100 transition-colors">
+<span>我的报名</span>
+<span class="material-symbols-outlined text-primary text-4xl">assignment_ind</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-between overflow-hidden rounded-2xl h-24 px-8 bg-white dark:bg-[#2d1a1a] border-[3px] border-black dark:border-white text-[#181111] dark:text-white text-2xl font-bold shadow-md active:bg-gray-100 transition-colors">
+<span>紧急联系人</span>
+<span class="material-symbols-outlined text-primary text-4xl">contact_emergency</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-between overflow-hidden rounded-2xl h-24 px-8 bg-white dark:bg-[#2d1a1a] border-[3px] border-black dark:border-white text-[#181111] dark:text-white text-2xl font-bold shadow-md active:bg-gray-100 transition-colors">
+<span>字体大小</span>
+<span class="material-symbols-outlined text-primary text-4xl">format_size</span>
+</button>
+</div>
+</div>
+<div class="flex px-4 py-8 mt-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-2xl h-16 px-5 flex-1 bg-primary text-white text-2xl font-bold shadow-xl active:scale-95 transition-transform">
+<span class="truncate">退出登录</span>
+</button>
+</div>
+<div class="mt-auto flex gap-1 border-t border-[#f4f0f0] dark:border-[#3d2a2a] bg-white dark:bg-background-dark px-2 pb-8 pt-4">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-4xl">home</span>
+<p class="text-base font-bold text-center">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-4xl">event_available</span>
+<p class="text-base font-bold text-center">社区活动</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined text-4xl">forum</span>
+<p class="text-base font-bold text-center">社区动态</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-base font-bold text-center">我的</p>
+</a>
+</div>
+</div>
+
+</body></html>

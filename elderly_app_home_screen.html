@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elderly App Home Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;family=Noto+Sans+SC:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .nav-item-active {
+            color: #131811;
+        }
+        .dark .nav-item-active {
+            color: #49ec13;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[480px] mx-auto shadow-2xl bg-white dark:bg-background-dark">
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-[#131811] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+<h2 class="text-[#131811] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">首页</h2>
+</div>
+<div class="px-4 py-2">
+<h1 class="text-[#131811] dark:text-white tracking-tight text-[36px] font-bold leading-tight text-left">早上好，王阿姨 😊</h1>
+<p class="text-[#6b8961] dark:text-primary/80 text-lg font-medium leading-normal pt-1">2023年10月27日 星期五</p>
+</div>
+<div class="flex-1 flex flex-col justify-center px-4 py-4">
+<button class="flex w-full h-full min-h-[220px] max-h-[320px] cursor-pointer flex-col items-center justify-center overflow-hidden rounded-xl bg-primary text-[#131811] shadow-lg active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined text-7xl mb-4" style="font-variation-settings: 'FILL' 1">volunteer_activism</span>
+<span class="text-3xl font-black tracking-wide">今日关怀打卡</span>
+<span class="text-lg mt-2 font-medium opacity-80">点击记录健康状态</span>
+</button>
+</div>
+<div class="flex flex-col gap-4 px-4 pb-4">
+<div class="flex gap-4 h-24">
+<button class="flex-1 flex items-center justify-center gap-2 cursor-pointer overflow-hidden rounded-lg bg-[#f1f4f0] dark:bg-primary/20 text-[#131811] dark:text-white text-xl font-bold leading-normal shadow-sm active:bg-primary/40">
+<span class="material-symbols-outlined text-2xl text-green-700 dark:text-primary">event</span>
+<span class="truncate">社区活动</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-2 cursor-pointer overflow-hidden rounded-lg bg-[#f1f4f0] dark:bg-primary/20 text-[#131811] dark:text-white text-xl font-bold leading-normal shadow-sm active:bg-primary/40">
+<span class="material-symbols-outlined text-2xl text-green-700 dark:text-primary">campaign</span>
+<span class="truncate">社区动态</span>
+</button>
+</div>
+<button class="flex w-full h-20 cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-lg bg-[#131811] text-white text-xl font-bold leading-normal shadow-md active:bg-black">
+<span class="material-symbols-outlined text-3xl text-primary">call</span>
+<span class="truncate">联系社区工作人员</span>
+</button>
+</div>
+<div class="bg-white dark:bg-[#1a2614] border-t border-[#e5e7eb] dark:border-[#2a3a22] pb-6 pt-2">
+<nav class="flex justify-around items-center px-2">
+<button class="flex flex-col items-center gap-1 flex-1 py-1 nav-item-active">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-[14px] font-bold">首页</span>
+</button>
+<button class="flex flex-col items-center gap-1 flex-1 py-1 text-[#6b7280] dark:text-gray-400">
+<span class="material-symbols-outlined text-3xl">event</span>
+<span class="text-[14px] font-bold">社区活动</span>
+</button>
+<button class="flex flex-col items-center gap-1 flex-1 py-1 text-[#6b7280] dark:text-gray-400">
+<span class="material-symbols-outlined text-3xl">campaign</span>
+<span class="text-[14px] font-bold">社区动态</span>
+</button>
+<button class="flex flex-col items-center gap-1 flex-1 py-1 text-[#6b7280] dark:text-gray-400">
+<span class="material-symbols-outlined text-3xl">person</span>
+<span class="text-[14px] font-bold">我的</span>
+</button>
+</nav>
+</div>
+</div>
+
+</body></html>

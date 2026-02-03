@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>社区活动列表</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        body {
+            font-family: 'Lexend', "Noto Sans SC", sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden max-w-md mx-auto shadow-2xl bg-white dark:bg-[#221010]">
+<div class="flex items-center bg-white dark:bg-[#2d1a1a] p-4 pb-4 justify-between sticky top-0 z-50 border-b border-[#f4f0f0] dark:border-[#3d2a2a]">
+<div class="text-[#181111] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-[#181111] dark:text-white text-2xl font-bold leading-tight tracking-tight flex-1 text-center">社区活动</h2>
+<div class="flex w-24 items-center justify-end">
+<p class="text-primary text-lg font-bold leading-normal tracking-wide shrink-0">返回首页</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto pb-32">
+<div class="px-4 pt-6 pb-2">
+<h1 class="text-[#181111] dark:text-white text-xl font-bold">为您推荐的精彩活动</h1>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-[#2d1a1a] overflow-hidden border border-[#f4f0f0] dark:border-[#3d2a2a]">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQNc6G1GYYfM_FoCFn-zY_nN-vy1t9SWev1eUKq-ncOfAI-qaY5IACpqoJsImXuECMPP-i_5C001XKNbq7rRZyH-ikNgJc0ayo_1Dfx1y8ix1MjHaUCa3l6Kl3r3aPQ6z5iWa-9CuMK697GfTQhA59lJIZKF-4VmKc2ONnNEzMyUOQm71BXo8p_Mgapz7gB_lan1y2ryk2kVI0tUMaqPzizgbgOXfuBC20S9n6OHqIBWb_Sa9WYgLI3lClC4uK7pF9rHQydnqj19A");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-6">
+<p class="text-[#181111] dark:text-white text-2xl font-bold leading-tight">书法交流会</p>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-2 text-[#896161] dark:text-[#c4a4a4]">
+<span class="material-symbols-outlined shrink-0">calendar_today</span>
+<p class="text-lg font-medium leading-normal">时间：10月20日 14:00</p>
+</div>
+<div class="flex items-start gap-2 text-[#896161] dark:text-[#c4a4a4]">
+<span class="material-symbols-outlined shrink-0">location_on</span>
+<p class="text-lg font-medium leading-normal">地点：社区活动中心二楼</p>
+</div>
+<p class="text-[#896161] dark:text-[#c4a4a4] text-lg font-normal leading-relaxed">一起来感受笔墨书香，现场有名家指导，欢迎书法爱好者交流心得。</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-8 bg-primary text-white text-xl font-bold shadow-md active:scale-95 transition-transform">
+<span class="truncate">我要报名</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-[#2d1a1a] overflow-hidden border border-[#f4f0f0] dark:border-[#3d2a2a]">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVsDKOApwP0OEM-gWcylMWQXewdlLi5YmBs95mcCQT8cGM14Cwx_PZleVGhqP-nrUdchXV8e-q5wQt2hRUSpDnkZxoAUHXLx-tZkHhTI-y9QrG5P5a5UP7NbvBF44r_RjTSbP3gtQ74w56EbPl3oGW1nCt877bobTth2mr87kjZ_DF-VjB1zuqLd4jIBFTlPnhIxTGWDSC8LeHJxOUIA-AgjPmoVt69OGQrRCXhQuvxOX5ezHEnmR5ZvrgyFfT4tRbdOY397xT2Z4");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-6">
+<p class="text-[#181111] dark:text-white text-2xl font-bold leading-tight">健康养生讲座</p>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-2 text-[#896161] dark:text-[#c4a4a4]">
+<span class="material-symbols-outlined shrink-0">calendar_today</span>
+<p class="text-lg font-medium leading-normal">时间：10月22日 09:30</p>
+</div>
+<div class="flex items-start gap-2 text-[#896161] dark:text-[#c4a4a4]">
+<span class="material-symbols-outlined shrink-0">location_on</span>
+<p class="text-lg font-medium leading-normal">地点：社区卫生服务站</p>
+</div>
+<p class="text-[#896161] dark:text-[#c4a4a4] text-lg font-normal leading-relaxed">专家讲解冬季养生常识与日常保健，关爱您的晚年健康。名额有限。</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-8 bg-primary text-white text-xl font-bold shadow-md active:scale-95 transition-transform">
+<span class="truncate">我要报名</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-[#2d1a1a] overflow-hidden border border-[#f4f0f0] dark:border-[#3d2a2a]">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0Ws0fGjvlQpxQUhHWESFrvay8u6cD8Gej5QztLjBXtvk_miSMIRP4e0z2liQH-oF-H2XZmy2DbaOQWPhQgJYKNtEY9CUhDf_RPTlDFYC4mMSDMT5LftwTUWIdLTgGBDNSR9k3F7ANyy-Z2fGXaLT5cLfS2e3ZQ2EDKNnkY5Db6fTsdqDjMGTNECEz1uD_3IVhh7H51g13gPlr0oOtOGrmbNV3CcQs4kz2PZMO0OFYNWMHLivRdAlYgoeDCXRMFxP4lYzyE5Ms_EQ");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-6">
+<p class="text-[#181111] dark:text-white text-2xl font-bold leading-tight">社区广场舞</p>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-2 text-[#896161] dark:text-[#c4a4a4]">
+<span class="material-symbols-outlined shrink-0">calendar_today</span>
+<p class="text-lg font-medium leading-normal">时间：每日 19:00</p>
+</div>
+<div class="flex items-start gap-2 text-[#896161] dark:text-[#c4a4a4]">
+<span class="material-symbols-outlined shrink-0">location_on</span>
+<p class="text-lg font-medium leading-normal">地点：社区中心广场</p>
+</div>
+<p class="text-[#896161] dark:text-[#c4a4a4] text-lg font-normal leading-relaxed">强身健体，乐享生活。每天半小时，舞出健康好心情。</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-8 bg-primary text-white text-xl font-bold shadow-md active:scale-95 transition-transform">
+<span class="truncate">我要报名</span>
+</button>
+</div>
+</div>
+</div>
+<div class="h-10"></div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto flex gap-1 border-t border-[#f4f0f0] dark:border-[#3d2a2a] bg-white dark:bg-[#2d1a1a] px-2 pb-8 pt-3 shadow-[0_-4px_10px_rgba(0,0,0,0.05)] z-50">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#c4a4a4] active:opacity-70 transition-opacity" href="#">
+<div class="flex h-10 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 36px;">home</span>
+</div>
+<p class="text-base font-bold leading-none">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary active:opacity-70 transition-opacity" href="#">
+<div class="flex h-10 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 36px; font-variation-settings: 'FILL' 1;">event</span>
+</div>
+<p class="text-base font-bold leading-none">社区活动</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#c4a4a4] active:opacity-70 transition-opacity" href="#">
+<div class="flex h-10 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 36px;">group</span>
+</div>
+<p class="text-base font-bold leading-none">社区动态</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#c4a4a4] active:opacity-70 transition-opacity" href="#">
+<div class="flex h-10 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 36px;">person</span>
+</div>
+<p class="text-base font-bold leading-none">我的</p>
+</a>
+</div>
+</div>
+
+</body></html>

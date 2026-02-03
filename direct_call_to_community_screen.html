@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181111] dark:text-white min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-[#181111] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-[24px]">arrow_back_ios</span>
+</div>
+<h2 class="text-[#181111] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12 font-display">联系社区</h2>
+</div>
+<!-- Main Calling Interface -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-10">
+<!-- Profile Header Component -->
+<div class="flex w-full flex-col gap-8 items-center">
+<div class="flex gap-6 flex-col items-center">
+<!-- Large Profile Picture -->
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-48 w-48 border-4 border-white dark:border-[#331a1a] shadow-xl" data-alt="Community service center staff member smiling icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMFTLdiSmAstojj2L3nBiXjMknhVdZ3_M4Xw-u6BpC1-BuwLl29umJwsJ5SFKT7OQ9IeNH6aZ1Q9tgmtPWict89bmt5VbspUdVRa31jz4kxOZbOVCmBDptnHfHaQxRDaONWVmE0s-YWG6Gi3wlPqNUcsQbyvq9NZ6KLH6diBqKXm8QnYWIUAaApupyBaiPC_Zky71UK_Ak5LIZtt4FoLNf7c4NYEP5EPN0rOrD_sI7AdwW2HAfQp39Z0Fv6ymkAVStLALW_EsvMLs");'>
+</div>
+<!-- Pulse Animation Placeholder (CSS only) -->
+<div class="absolute inset-0 rounded-full bg-primary/20 scale-110 -z-10 animate-pulse"></div>
+</div>
+<div class="flex flex-col items-center justify-center space-y-2">
+<p class="text-[#181111] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] text-center font-display">社区服务中心</p>
+<div class="flex items-center gap-2">
+<span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+<p class="text-primary text-xl font-medium leading-normal text-center">正在呼叫...</p>
+</div>
+<p class="text-[#896161] dark:text-[#a08080] text-lg font-normal leading-normal text-center tracking-wider">123-4567-8901</p>
+</div>
+</div>
+</div>
+<!-- Call Features (Mute, Keypad, Speaker) -->
+<div class="mt-16 grid grid-cols-3 gap-8 w-full max-w-xs">
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">mic_off</span>
+</div>
+<span class="text-sm font-medium">静音</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">apps</span>
+</div>
+<span class="text-sm font-medium">拨号盘</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">volume_up</span>
+</div>
+<span class="text-sm font-medium">免提</span>
+</div>
+</div>
+</main>
+<!-- Bottom Action Button -->
+<div class="px-6 py-10 mb-8">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-20 px-5 bg-primary text-white gap-3 shadow-lg hover:opacity-90 active:scale-95 transition-all">
+<div class="bg-white/20 p-2 rounded-full">
+<span class="material-symbols-outlined text-white text-[32px]">call_end</span>
+</div>
+<span class="truncate text-2xl font-bold leading-normal tracking-[0.05em] font-display">挂断呼叫</span>
+</button>
+</div>
+</body></html>

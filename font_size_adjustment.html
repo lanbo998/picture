@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13ec5b",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102216",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans SC"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", "Noto Sans SC", sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#111813] dark:text-white min-h-screen">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-[430px] mx-auto overflow-x-hidden shadow-2xl">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-[#1a2e20] p-4 pb-4 justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="text-[#111813] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-[32px]">arrow_back_ios</span>
+</div>
+<h2 class="text-[#111813] dark:text-white text-2xl font-bold leading-tight tracking-tight flex-1 text-center pr-12">字体大小设置</h2>
+</div>
+<!-- Section: Preview Area -->
+<div class="flex-1 flex flex-col">
+<div class="px-4 pt-8">
+<h3 class="text-[#111813] dark:text-white text-xl font-bold leading-tight tracking-tight px-2 pb-4">预览效果</h3>
+<!-- HeadlineText Container (Simulating the sample text box) -->
+<div class="bg-white dark:bg-[#1a2e20] rounded-lg p-10 shadow-sm border border-gray-100 dark:border-gray-800 min-h-[240px] flex items-center justify-center text-center">
+<h1 class="text-[#111813] dark:text-white tracking-tight text-[40px] font-bold leading-tight">这是现在的文字大小</h1>
+</div>
+</div>
+<!-- Section: Selection Area -->
+<div class="px-4 mt-8">
+<h3 class="text-[#111813] dark:text-white text-xl font-bold leading-tight tracking-tight px-2 pb-4">选择字体大小</h3>
+<!-- SegmentedButtons (Huge variant for elderly accessibility) -->
+<div class="flex py-3">
+<div class="flex h-20 flex-1 items-center justify-center rounded-2xl bg-white dark:bg-[#1a2e20] p-2 shadow-sm border border-gray-100 dark:border-gray-800">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-xl px-2 has-[:checked]:bg-primary has-[:checked]:text-black text-[#61896f] dark:text-gray-400 text-xl font-bold leading-normal transition-all">
+<span class="truncate">标准</span>
+<input class="invisible w-0" name="font-size-selection" type="radio" value="标准"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-xl px-2 has-[:checked]:bg-primary has-[:checked]:text-black text-[#61896f] dark:text-gray-400 text-xl font-bold leading-normal transition-all">
+<span class="truncate">大号</span>
+<input class="invisible w-0" name="font-size-selection" type="radio" value="大号"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-xl px-2 has-[:checked]:bg-primary has-[:checked]:text-black text-[#61896f] dark:text-gray-400 text-xl font-bold leading-normal transition-all">
+<span checked="" class="invisible w-0" name="font-size-selection" type="radio" value="特大号"></span>
+<span class="truncate">特大号</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Helper Text -->
+<div class="px-6 mt-4">
+<p class="text-gray-500 dark:text-gray-400 text-lg">点击上方按钮可即时预览不同大小的文字效果，帮助您获得更舒适的阅读体验。</p>
+</div>
+</div>
+<!-- Confirm Button Area -->
+<div class="p-6 bg-white dark:bg-[#1a2e20] border-t border-gray-100 dark:border-gray-800 pb-10">
+<button class="w-full bg-primary hover:opacity-90 text-black text-2xl font-bold py-6 rounded-2xl shadow-lg flex items-center justify-center gap-3 active:scale-95 transition-transform">
+<span>确定并返回</span>
+<span class="material-symbols-outlined text-[28px] font-bold">check_circle</span>
+</button>
+</div>
+</div>
+</body></html>

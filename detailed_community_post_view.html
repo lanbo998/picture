@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181111] dark:text-white min-h-screen flex flex-col">
+<main class="flex-grow">
+<!-- Header Image Section -->
+<div class="@container">
+<div class="@[480px]:px-4 @[480px]:pt-3">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden bg-white dark:bg-zinc-800 @[480px]:rounded-xl min-h-[40vh]" data-alt="A peaceful neighborhood park with elderly people walking" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmnYLyKZdssIOKbPJBgsdS-KypyJNTgmvHDRaivCs_pqV1baWzbBeS35QzypOoURqVQRs30hODnhfyVj-HsOtMxUt6lRlVOzlX-9qOSTePJrq-PeQPuBQz_Y3SbKjT_BHeYFaq-GNuBeRGPgNruegdXMUURUkqGGBsXtEs8G1fPIFFRwF60Ya_sQALbgU2JeKA00XkKgUs0HTwz4PpULavyugyflU9wkA9Og35opFgaNfrL0dPmIWt5ZxVX_xFcCFBmWN53j2dxxY");'>
+</div>
+</div>
+</div>
+<!-- Content Section -->
+<div class="px-4 py-6">
+<h1 class="text-[#181111] dark:text-white tracking-tight text-[36px] font-bold leading-tight pb-4">
+                社区长者康乐活动中心今天开放了
+            </h1>
+<p class="text-[#181111] dark:text-gray-200 text-[22px] font-normal leading-relaxed pb-8">
+                大家好！今天我们社区的康乐活动中心已经正式对外开放。这里有宽敞的休息室、棋牌桌以及专门为长辈们准备的健身器材。欢迎大家随时过来坐坐，聊聊天，锻炼身体。中午还提供热腾腾的免费茶水服务。
+            </p>
+</div>
+<!-- Voice Playback Button (Prominent for Elderly) -->
+<div class="px-4 py-4">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-20 px-5 bg-primary text-white gap-4 shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-4xl">volume_up</span>
+<span class="text-2xl font-bold">点击语音播放</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation/Action Bar -->
+<footer class="sticky bottom-0 bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-zinc-800 px-4 py-6">
+<div class="flex gap-4 max-w-[600px] mx-auto">
+<button class="flex-1 flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-5 bg-gray-200 dark:bg-zinc-700 text-[#181111] dark:text-white text-xl font-bold active:bg-gray-300">
+<span class="material-symbols-outlined mr-2">arrow_back</span>
+<span>返回</span>
+</button>
+<button class="flex-1 flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-5 bg-primary text-white text-xl font-bold active:bg-red-700 shadow-md">
+<span class="material-symbols-outlined mr-2">favorite</span>
+<span>点赞</span>
+</button>
+</div>
+</footer>
+<!-- Spacer for mobile safe area -->
+<div class="h-6 bg-background-light dark:bg-background-dark"></div>
+</body></html>

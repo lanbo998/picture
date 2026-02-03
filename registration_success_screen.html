@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec37",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102213",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col items-center">
+<!-- Top Navigation Bar -->
+<div class="w-full max-w-[480px] bg-background-light dark:bg-background-dark p-4 pb-2 flex items-center justify-between">
+<div class="w-12"></div> <!-- Spacer for centering -->
+<h2 class="text-[#111812] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center font-display">注册成功</h2>
+<div class="w-12 flex justify-end">
+<span class="material-symbols-outlined text-[#111812] dark:text-white">close</span>
+</div>
+</div>
+<!-- Main Content Container -->
+<div class="flex-1 w-full max-w-[480px] flex flex-col items-center justify-center px-6 py-10 space-y-8">
+<!-- Celebratory Visual -->
+<div class="w-full flex justify-center">
+<div class="relative w-64 h-64 rounded-full bg-primary/10 dark:bg-primary/5 flex items-center justify-center">
+<!-- Large Floral Icon for Visual Comfort and Celebration -->
+<div class="w-48 h-48 rounded-xl overflow-hidden bg-cover bg-center" data-alt="A beautiful bouquet of pink and yellow flowers in a vase" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBEW9R4-iDHzxR9GnrpdfhjXIvp0kY7WJJBl_7BUTWbZf9SMoD95FEQrRph1M2MVsBTZD2QiM4KZCVgwI869IKrfxiuKxj1M1tXAyqxLPXOvYbIFxYGYLCWkPZCk1UzHaNa2pGXJM-XsygnOfssNccskLu0XL4Yeu9tDFh8rWhwAtMhP0vbUr0alA8RvRpvb8VV_CtJ3yU5dWJ1P_Lg48hq9e8EcNDueDqPrZcgNpz0ydx3L93q5Mn70p-fXptxuoQFi7x6cXe6Ps4");'>
+</div>
+<!-- Decorative Petals (Symbolic) -->
+<span class="material-symbols-outlined absolute top-4 right-4 text-primary text-4xl">local_florist</span>
+<span class="material-symbols-outlined absolute bottom-8 left-4 text-primary text-3xl">favorite</span>
+</div>
+</div>
+<!-- Headline and Title -->
+<div class="text-center space-y-4">
+<h1 class="text-[#111812] dark:text-white tracking-tight text-[40px] font-bold leading-tight font-display">
+                注册成功！🌸
+            </h1>
+<h2 class="text-[#111812] dark:text-gray-300 text-[26px] font-semibold leading-tight tracking-[-0.015em] font-display">
+                王阿姨，欢迎回家
+            </h2>
+<p class="text-gray-600 dark:text-gray-400 text-lg px-4">
+                您的健康生活伴侣已准备就绪，让我们一起开启美好的一天。
+            </p>
+</div>
+<!-- Call to Action Button -->
+<div class="w-full pt-8 flex flex-col items-center">
+<button class="w-full max-w-[340px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-20 px-10 bg-primary text-[#111812] text-2xl font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform active:scale-95 flex gap-3 font-display">
+<span class="truncate">开始使用</span>
+<span class="material-symbols-outlined font-bold">arrow_forward</span>
+</button>
+<p class="mt-6 text-sm text-gray-500 dark:text-gray-500 font-medium">
+                点击上方按钮进入首页
+            </p>
+</div>
+</div>
+<!-- Bottom Spacing for iOS Safe Area -->
+<div class="h-10 bg-transparent"></div>
+</body></html>

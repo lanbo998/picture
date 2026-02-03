@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec37",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102213",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1.5rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden max-w-[480px] mx-auto">
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<button class="flex items-center justify-center p-2 text-[#111812] dark:text-white">
+<span class="material-symbols-outlined text-[32px]">arrow_back_ios</span>
+</button>
+<h2 class="text-[#111812] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">注册</h2>
+</div>
+<div class="px-6 pt-10 pb-6">
+<h1 class="text-[#111812] dark:text-white tracking-tight text-[40px] font-bold leading-tight text-center">
+                欢迎加入社区 👋
+            </h1>
+<p class="text-[#618968] dark:text-[#a1bca6] text-xl text-center mt-4">在这里，开启您的健康生活</p>
+</div>
+<div class="flex flex-col gap-6 px-6 py-4">
+<div class="flex flex-col gap-2">
+<label class="flex flex-col w-full">
+<p class="text-[#111812] dark:text-white text-xl font-bold leading-normal pb-2">您的姓名</p>
+<input class="form-input flex w-full rounded-2xl text-[#111812] focus:outline-0 focus:ring-4 focus:ring-primary/30 border-4 border-[#dbe6dd] dark:border-[#2d4a32] bg-white dark:bg-[#1a2e1d] h-20 placeholder:text-[#618968] p-6 text-2xl font-bold leading-normal" placeholder="请输入姓名" type="text"/>
+</label>
+</div>
+<div class="flex flex-col gap-2">
+<label class="flex flex-col w-full">
+<p class="text-[#111812] dark:text-white text-xl font-bold leading-normal pb-2">您的手机号码</p>
+<input class="form-input flex w-full rounded-2xl text-[#111812] focus:outline-0 focus:ring-4 focus:ring-primary/30 border-4 border-[#dbe6dd] dark:border-[#2d4a32] bg-white dark:bg-[#1a2e1d] h-20 placeholder:text-[#618968] p-6 text-2xl font-bold leading-normal" placeholder="请输入手机号码" type="tel"/>
+</label>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-[#111812] dark:text-white text-xl font-bold leading-normal pb-2">验证码</p>
+<div class="flex gap-4">
+<label class="flex flex-col flex-1">
+<input class="form-input flex w-full rounded-2xl text-[#111812] focus:outline-0 focus:ring-4 focus:ring-primary/30 border-4 border-[#dbe6dd] dark:border-[#2d4a32] bg-white dark:bg-[#1a2e1d] h-20 placeholder:text-[#618968] p-6 text-2xl font-bold leading-normal" placeholder="验证码" type="number"/>
+</label>
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-2xl h-20 px-4 bg-[#f0f4f1] dark:bg-[#2d4a32] text-[#111812] dark:text-white text-xl font-bold border-2 border-[#dbe6dd] dark:border-[#3e6344]">
+                        获取验证码
+                    </button>
+</div>
+</div>
+<div class="mt-8">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-24 px-10 bg-primary text-[#102213] text-3xl font-black shadow-lg hover:scale-[1.02] active:scale-95 transition-transform">
+<span class="truncate">立即注册</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center py-10 mt-auto">
+<a class="text-[#111812] dark:text-white text-2xl font-bold underline underline-offset-8 decoration-primary decoration-4" href="#">
+                已有账号？自动登录
+            </a>
+</div>
+<div class="px-8 pb-8">
+<div class="flex items-center gap-3 p-4 bg-primary/10 rounded-2xl border border-primary/20">
+<span class="material-symbols-outlined text-primary text-3xl">info</span>
+<p class="text-[#111812] dark:text-white text-lg font-medium">大字体模式已开启，方便您阅读</p>
+</div>
+</div>
+</div>
+
+</body></html>

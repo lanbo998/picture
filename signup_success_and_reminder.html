@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Signup Success</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;family=Noto+Sans+SC:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181111] dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden mx-auto max-w-[480px]">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-[#2d1a1a] p-4 pb-2 justify-between">
+<div class="text-[#181111] dark:text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back_ios</span>
+</div>
+<h2 class="text-[#181111] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">报名详情</h2>
+</div>
+<!-- Header Image with Celebration Theme -->
+<div class="@container">
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col items-center justify-center overflow-hidden bg-white dark:bg-[#2d1a1a] @[480px]:rounded-xl min-h-[260px]" data-alt="Happy elderly people participating in community activity" style='background-image: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlGdyoxaaCWw64hWttvARyXPVXdm0q5EDC5Q9JrCWdZ-ce3OLP8nEbk4OObfbE2gJUZkl5ujX25LxBRDat6mxSbnRg-Hge_Qz2nKxf-MPxYGyqBieP7vnhqjP6C0Bg6Az5SKykJVPSGPo5KJ-uXfBD2Vsm30I2iwB0Un4D-e4dNZqknFVrwINMd6o8rZl_3SoxKu5cfuyZfnlcdIeouIcxEEtUO8ba2ULdKqc0ZbvYJBiLhhkeTerPLBtyscLJSOpg_tHS-VKeGqQ");'>
+<span class="material-symbols-outlined text-primary" style="font-size: 120px; font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+</div>
+</div>
+<!-- HeadlineText -->
+<div class="bg-white dark:bg-[#2d1a1a] mt-2">
+<h1 class="text-[#181111] dark:text-white tracking-light text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-6">报名成功啦！🌸</h1>
+<p class="text-center text-[#896161] dark:text-[#c4a4a4] pb-4 px-6 text-lg">太棒了，期待在那儿见到您！</p>
+</div>
+<!-- DescriptionList (Event Details) -->
+<div class="bg-white dark:bg-[#2d1a1a] mx-4 mt-4 rounded-xl shadow-sm overflow-hidden">
+<div class="p-4 grid grid-cols-[30%_1fr] gap-x-2">
+<div class="col-span-2 grid grid-cols-subgrid border-b border-[#f4f0f0] dark:border-[#3d2a2a] py-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+<p class="text-[#896161] dark:text-[#c4a4a4] text-lg font-normal">时间</p>
+</div>
+<p class="text-[#181111] dark:text-white text-lg font-bold">2月5日上午9点</p>
+</div>
+<div class="col-span-2 grid grid-cols-subgrid py-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="text-[#896161] dark:text-[#c4a4a4] text-lg font-normal">地点</p>
+</div>
+<p class="text-[#181111] dark:text-white text-lg font-bold">社区活动中心</p>
+</div>
+</div>
+</div>
+<!-- Map Placeholder (Implicit detail for orientation) -->
+<div class="px-4 py-4">
+<div class="w-full h-32 bg-gray-200 dark:bg-gray-700 rounded-xl overflow-hidden relative" data-location="Community Activity Center" style="">
+<div class="absolute inset-0 flex items-center justify-center bg-[#f0eaea] dark:bg-[#3d2a2a]">
+<span class="material-symbols-outlined text-[#896161] mr-2">map</span>
+<span class="text-[#896161] font-medium">查看地图位置</span>
+</div>
+</div>
+</div>
+<!-- ButtonGroup -->
+<div class="mt-auto pb-10">
+<div class="flex justify-center">
+<div class="flex flex-1 gap-4 max-w-[480px] flex-col items-stretch px-4 py-3">
+<!-- High contrast primary action -->
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-5 bg-primary text-white text-xl font-bold leading-normal tracking-[0.015em] shadow-lg active:scale-95 transition-transform">
+<span class="truncate">知道了</span>
+</button>
+<!-- Voice Reminder Button (Secondary) -->
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-16 px-5 bg-[#f4f0f0] dark:bg-[#3d2a2a] text-[#181111] dark:text-white text-xl font-bold leading-normal tracking-[0.015em] active:scale-95 transition-transform border-2 border-transparent">
+<span class="material-symbols-outlined">record_voice_over</span>
+<span class="truncate">提醒我 (语音闹钟)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Emergency Contact Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111813] dark:text-white">
+<div class="relative flex h-screen w-full flex-col overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="flex items-center bg-white dark:bg-[#1a2e20] p-4 pb-4 justify-between border-b border-[#dbe6df] dark:border-[#2a3f30] sticky top-0 z-10">
+<div class="text-[#111813] dark:text-white flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-3xl">arrow_back</span>
+</div>
+<h2 class="text-[#111813] dark:text-white text-xl font-bold leading-tight tracking-tight flex-1 text-center pr-12">
+                紧急联系人设置
+            </h2>
+</header>
+<main class="flex-1 overflow-y-auto pb-32">
+<!-- HeadlineText -->
+<div class="px-6 pt-10 pb-6">
+<h1 class="text-[#111813] dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left">
+                    紧急情况下<br/>我们将拨打此电话
+                </h1>
+<p class="text-[#61896f] dark:text-[#a0c4ac] text-lg mt-4 font-medium">请确保信息真实有效</p>
+</div>
+<div class="space-y-6 px-6">
+<!-- TextField: Name -->
+<div class="flex flex-col gap-3">
+<label class="flex flex-col w-full">
+<p class="text-[#111813] dark:text-white text-xl font-bold leading-normal pb-3">联系人姓名</p>
+<input class="form-input flex w-full min-w-0 flex-1 rounded-2xl text-[#111813] dark:text-white focus:outline-0 focus:ring-4 focus:ring-primary/20 border-2 border-[#dbe6df] dark:border-[#2a3f30] bg-white dark:bg-[#1a2e20] h-18 placeholder:text-[#61896f] p-5 text-xl font-medium leading-normal" placeholder="请输入联系人姓名" type="text"/>
+</label>
+</div>
+<!-- TextField: Phone -->
+<div class="flex flex-col gap-3">
+<label class="flex flex-col w-full">
+<p class="text-[#111813] dark:text-white text-xl font-bold leading-normal pb-3">手机号码</p>
+<input class="form-input flex w-full min-w-0 flex-1 rounded-2xl text-[#111813] dark:text-white focus:outline-0 focus:ring-4 focus:ring-primary/20 border-2 border-[#dbe6df] dark:border-[#2a3f30] bg-white dark:bg-[#1a2e20] h-18 placeholder:text-[#61896f] p-5 text-xl font-medium leading-normal" placeholder="请输入手机号码" type="tel"/>
+</label>
+</div>
+<!-- SingleButton: Pick from Contacts -->
+<div class="flex pt-4">
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-2xl h-16 px-6 bg-[#f0f4f2] dark:bg-[#233829] text-[#111813] dark:text-white gap-3 text-lg font-bold leading-normal border border-[#dbe6df] dark:border-[#2a3f30]">
+<span class="material-symbols-outlined text-3xl text-primary">person_add</span>
+<span>从通讯录选择</span>
+</button>
+</div>
+</div>
+<!-- Safe Area Spacer -->
+<div class="h-10"></div>
+</main>
+<!-- Fixed Bottom Button: Save Settings -->
+<div class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-6 border-t border-[#dbe6df] dark:border-[#2a3f30]">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-18 px-10 bg-primary text-[#102216] text-xl font-black leading-normal shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-transform">
+<span class="truncate">保存设置</span>
+</button>
+<!-- iOS Home Indicator Space -->
+<div class="h-4"></div>
+</div>
+</div>
+</body></html>

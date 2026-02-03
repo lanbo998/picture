@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>消息中心 - 大字版</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 32px;
+        }
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="sticky top-0 z-50 flex items-center bg-white dark:bg-[#2d1a1a] p-4 pb-4 border-b border-[#f4f0f0] dark:border-[#3d2a2a] justify-between">
+<div class="flex items-center gap-2 cursor-pointer">
+<span class="material-symbols-outlined text-[#181111] dark:text-white">arrow_back_ios</span>
+<p class="text-[#ec1313] text-2xl font-bold leading-normal tracking-[0.015em] shrink-0">返回</p>
+</div>
+<h2 class="text-[#181111] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">消息中心</h2>
+</div>
+<div class="flex flex-col gap-4 p-4 mb-32">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-md bg-white dark:bg-[#2d1a1a] overflow-hidden border-2 border-transparent active:border-primary">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover" data-alt="Doctor checking health records on a tablet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_fGWGB0n6aidWG_OCUr2DbRILcH43IHRbnX2EQ_eptQ-1UGxfKP7FGm61MaAvJhP8fU4qCX_iWFIJMhOX7aRy5ZN7g5kRM6LUWWs723GY0v8ig5yxfyKFXu30Q1wU0prz8MxZPwhGDxs6sqD5jFLi0aMHLRCmtz-sfoZ7OgdcJb5axn9e1sbY4b1IdkwiEPz7KGLPkbLH7HyeKbKISxftutU0MokUcn02Ko4HC4Nar2sFtLS2Srh7yqg7jVKCYl8qnBFfdD6eHPM");'></div>
+<div class="flex w-full flex-col items-stretch justify-center gap-3 p-5">
+<p class="text-[#896161] dark:text-[#b09898] text-xl font-medium leading-normal">2023-10-24 08:30</p>
+<p class="text-[#181111] dark:text-white text-2xl font-bold leading-tight tracking-tight">系统通知：健康打卡提醒</p>
+<div class="flex flex-col gap-4">
+<p class="text-[#181111] dark:text-[#e0d0d0] text-xl font-normal leading-relaxed">
+                            您今天还没完成健康晨午检，请记得及时记录。保持健康，从每天打卡开始。
+                        </p>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-16 bg-[#ec1313] text-white text-2xl font-bold shadow-lg active:scale-95 transition-transform">
+<span class="truncate">点开看看</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-md bg-white dark:bg-[#2d1a1a] overflow-hidden border-2 border-transparent active:border-primary">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover" data-alt="Elderly people smiling and giving a thumbs up" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjoBbkTU6Hj1tRM5QJC7_LI-iEAydhDjj5rpzW4kGYuJ8QiZrs6qskw75LfVkpkMPghrZBc1M8IWGxvu-ngagFJXi0pNDkXWVAOh-guZV1JiSWR-PxzGOrsPIgiWVBQdyJeTyAbIxipUdzut_fYM8Rly42UTWR3eF_FkVYn3Irq8ueJzDIVcAX6aNR68M42M6xJHEL4IEnOEkV3qYMsUvkokRwMMV-vTMP_gZ6iJz_6QWZ8e7d_Gi3wI_odYhLoB5CMu1EByG1XNM");'></div>
+<div class="flex w-full flex-col items-stretch justify-center gap-3 p-5">
+<p class="text-[#896161] dark:text-[#b09898] text-xl font-medium leading-normal">2023-10-24 10:15</p>
+<p class="text-[#181111] dark:text-white text-2xl font-bold leading-tight tracking-tight">动态提醒：有人为您点赞</p>
+<div class="flex flex-col gap-4">
+<p class="text-[#181111] dark:text-[#e0d0d0] text-xl font-normal leading-relaxed">
+                            王大爷在您的社区动态下点了一个赞，夸您的花养得真好，快去看看吧。
+                        </p>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-16 bg-[#ec1313] text-white text-2xl font-bold shadow-lg active:scale-95 transition-transform">
+<span class="truncate">点开看看</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-md bg-white dark:bg-[#2d1a1a] overflow-hidden border-2 border-transparent active:border-primary">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover" data-alt="Rainy day view from a window" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuApS8yJ3iehpSTp5mhrAnT7adJqO_UmnLD3-8Swje6ukhiUg1FC3HkGE0yRjt2yYfWukg1GG-Qbp5plws9tUXMZ2vwap9vTRydcHanW4Q8g9Vrr4LkZgOcShUBKC-EJqn6HtvzrCph_M_Srn4VQxcKWbfw2zfZncUvubBf1CzdzLsqo7LlIAVXbCnWkCECGfa4ohfCzaC1Dh6dzZBlG5h-8CaU5zMH-4-M-XI_tdrmKwUt_AcwO56jbNt6gJCMbja59_CzNNgwLXwc");'></div>
+<div class="flex w-full flex-col items-stretch justify-center gap-3 p-5">
+<p class="text-[#896161] dark:text-[#b09898] text-xl font-medium leading-normal">2023-10-23 18:00</p>
+<p class="text-[#181111] dark:text-white text-2xl font-bold leading-tight tracking-tight">系统通知：天气变化提醒</p>
+<div class="flex flex-col gap-4">
+<p class="text-[#181111] dark:text-[#e0d0d0] text-xl font-normal leading-relaxed">
+                            明天有小雨，气温下降5度。出门请记得带伞，并多加一件外衣。
+                        </p>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-16 bg-[#ec1313] text-white text-2xl font-bold shadow-lg active:scale-95 transition-transform">
+<span class="truncate">查看详情</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 z-50 flex gap-1 border-t border-[#f4f0f0] dark:border-[#3d2a2a] bg-white dark:bg-[#2d1a1a] px-2 pb-8 pt-3 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#b09898]" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-lg font-bold leading-normal tracking-tight whitespace-nowrap">首页</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#b09898]" href="#">
+<span class="material-symbols-outlined">event</span>
+<p class="text-lg font-bold leading-normal tracking-tight whitespace-nowrap">社区活动</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#b09898]" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-lg font-bold leading-normal tracking-tight whitespace-nowrap">社区动态</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#896161] dark:text-[#b09898]" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-lg font-bold leading-normal tracking-tight whitespace-nowrap">我的</p>
+</a>
+</div>
+</div>
+
+</body></html>

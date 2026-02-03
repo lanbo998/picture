@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;family=Noto+Sans+SC:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans SC"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans SC', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181111] dark:text-white min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden max-w-md mx-auto bg-white dark:bg-background-dark shadow-xl">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-100 dark:border-gray-800">
+<div class="text-[#181111] dark:text-white flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-3xl">arrow_back_ios</span>
+</div>
+<h2 class="text-[#181111] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">通知详情</h2>
+</div>
+<main class="flex-1 flex flex-col">
+<!-- HeadlineText - Enlarged for elderly users -->
+<div class="px-4 pt-8 pb-4">
+<h1 class="text-[#181111] dark:text-white tracking-tight text-[36px] font-bold leading-tight text-left">
+                    社区健康讲座及义诊活动通知
+                </h1>
+</div>
+<!-- Date/Meta info -->
+<div class="px-4 flex items-center gap-2 text-gray-500 dark:text-gray-400 mb-6">
+<span class="material-symbols-outlined text-lg">calendar_today</span>
+<span class="text-lg">2023年10月25日</span>
+</div>
+<!-- BodyText - Extremely large font for clarity -->
+<div class="px-4 py-4 flex-1">
+<p class="text-[#181111] dark:text-gray-100 text-[22px] font-normal leading-relaxed">
+                    各位居民朋友：<br/><br/>
+                    为了关爱社区老年人的身体健康，我们邀请了市中心医院的专家团队，于本周五（10月27日）上午9:00在社区三楼大厅举办“老年慢性病预防”讲座。<br/><br/>
+                    讲座结束后将进行现场义诊，提供免费测血压、测血糖及健康咨询服务。请有需要的居民携带医保卡准时参加。<br/><br/>
+                    祝大家身体健康！
+                </p>
+</div>
+<!-- Contextual Image Placeholder -->
+<div class="px-4 py-4">
+<div class="w-full h-48 rounded-xl bg-gray-200 dark:bg-gray-800 flex items-center justify-center overflow-hidden">
+<img alt="Doctor talking to elderly person" class="w-full h-full object-cover" data-alt="Doctor providing medical consultation to an elderly person" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDYAdmGEO-UqUEIYgNLdv6hS76StI2BCWWgoIN9rWr_XJ4BkT85uSZpr-xmhcoQojP-XCgNwsVuS0-_RX0htCHKRd6ngI30OjP5utdhuFiTAhFBl0ZcqHhftdOQyJuWBgGN2oFS5adOFfmCvKC3BGM-1nC1sd-xxN6NzlArx1nYy5moJAfSyc9jvbW47Pr75qwhRpfm83KbIy9zLPADMDPhsgwv8syAEHOUtGMQIoAnjePxzAJ426bQCFKChiwLBa05vrIO2bRJgc"/>
+</div>
+</div>
+</main>
+<!-- SingleButton - Full width, high contrast -->
+<div class="sticky bottom-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 px-4 py-6">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-5 bg-primary text-white text-2xl font-bold leading-normal tracking-[0.015em] shadow-lg active:scale-[0.98] transition-transform">
+<span class="truncate">我知道了</span>
+</button>
+</div>
+</div>
+</body></html>
